@@ -1,0 +1,25 @@
+<div class="nk-sidebar">
+    <div class="nk-nav-scroll">
+        <ul class="metismenu mt-2" id="menu">
+            <li>
+                <a class="has-arrow" href="javascript:void()" aria-expanded="false">
+                    <i class="icon-speedometer menu-icon"></i><span class="nav-text">Manage Blogs</span>
+                </a>
+                <ul aria-expanded="false">
+                    <li><a href="blog-category.php">Blog Category</a></li>
+                    <li><a href="posts.php">Blog Posts</a></li>
+                </ul>
+            </li>
+
+            <li>
+                <a class="has-arrow" href="javascript:void()" aria-expanded="false">
+                    <i class="icon-speedometer menu-icon"></i><span class="nav-text">Manage Users</span>
+                </a>
+                <ul aria-expanded="false">
+                    <li><a href="users.php">System Users</a></li>
+                </ul>
+            </li>
+
+        </ul>
+    </div>
+</div>
